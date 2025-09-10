@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Дополнительные стили для Ant Design */
+.ant-form-item-label > label {
+  font-weight: 600;
+  color: #374151;
+}
+
+.ant-input, .ant-select-selector, .ant-input-password {
+  border-radius: 6px;
+}
+
+.ant-btn-primary {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.ant-btn-primary:hover {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+.ant-btn-danger {
+  color: #ef4444;
+  border-color: #ef4444;
+}
+
+.ant-btn-danger:hover {
+  color: #dc2626;
+  border-color: #dc2626;
+}
